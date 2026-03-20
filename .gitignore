@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Docker volumes (local data)
+pgdata/
+miniodata/
+
+# Test artifacts
+/tmp/
+*.mp4
+*.mp3
+*.srt
+
+# Environment
+.env
